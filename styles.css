@@ -1,0 +1,469 @@
+/* Google Font Import */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* Universal Selector */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+/* Body Styles */
+body{
+
+  font-family:'Poppins',sans-serif;
+
+  background-image:url("https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1400&q=80");
+
+  background-size:cover;
+
+  background-attachment:fixed;
+
+  color:#222;
+
+  line-height:1.7;
+
+}
+
+/* Header Styles */
+#mainHeader{
+
+  background:rgba(0,0,0,0.82);
+
+  color:white;
+
+  text-align:center;
+
+  padding:25px;
+
+  border-bottom:4px solid #00bfff;
+
+}
+
+/* Main Heading */
+#mainHeader h1{
+
+  font-size:38px;
+
+  letter-spacing:2px;
+
+  text-transform:uppercase;
+
+}
+
+/* Tagline */
+.tagline{
+
+  margin-top:8px;
+
+  font-size:16px;
+
+  font-style:italic;
+
+  color:#d8ecff;
+
+}
+
+/* Navigation Menu */
+nav ul{
+
+  list-style-type:none;
+
+  margin-top:18px;
+
+}
+
+/* Navigation List */
+nav ul li{
+
+  display:inline-block;
+
+  margin:0 12px;
+
+}
+
+/* Navigation Links */
+nav a:link{
+
+  color:white;
+
+  text-decoration:none;
+
+  font-weight:600;
+
+}
+
+nav a:visited{
+
+  color:#d3d3d3;
+
+}
+
+nav a:hover{
+
+  color:#00c3ff;
+
+  text-decoration:underline;
+
+}
+
+nav a:active{
+
+  color:yellow;
+
+}
+
+/* Section Styles */
+section{
+
+  width:90%;
+
+  margin:25px auto;
+
+  padding:25px;
+
+  background:rgba(255,255,255,0.94);
+
+  border-radius:12px;
+
+  box-shadow:0 4px 10px rgba(0,0,0,0.15);
+
+}
+
+/* Section Headings */
+h2{
+
+  background:linear-gradient(to right,#007bff,#00d4ff);
+
+  color:white;
+
+  padding:12px;
+
+  border-radius:8px;
+
+  text-align:center;
+
+  margin-bottom:20px;
+
+  letter-spacing:1px;
+
+}
+
+/* Group Selector */
+h3,
+p{
+
+  letter-spacing:0.4px;
+
+}
+
+/* Welcome Banner */
+#welcomeBanner{
+
+  background:#0057b8;
+
+  color:white;
+
+  padding:25px;
+
+  border-radius:10px;
+
+  text-align:center;
+
+}
+
+/* Highlight Box */
+.highlight{
+
+  background:rgba(255,255,0,0.75);
+
+  margin-top:15px;
+
+  padding:10px;
+
+  border-left:5px solid orange;
+
+  font-weight:600;
+
+  text-align:center;
+
+}
+
+/* Event Container */
+.eventContainer{
+
+  display:grid;
+
+  grid-template-columns:repeat(3,1fr);
+
+  gap:20px;
+
+}
+
+/* Event Cards */
+.eventCard{
+
+  background:#ffffff;
+
+  border:2px solid #007bff;
+
+  border-radius:12px;
+
+  padding:18px;
+
+  text-align:center;
+
+  transition:0.3s;
+
+}
+
+/* Hover Effect */
+.eventCard:hover{
+
+  transform:translateY(-5px);
+
+  box-shadow:0 5px 12px rgba(0,0,0,0.2);
+
+}
+
+/* Event Images */
+.event-img{
+
+  width:100%;
+
+  height:190px;
+
+  object-fit:cover;
+
+  border-radius:10px;
+
+  border:4px solid #00bfff;
+
+  cursor:pointer;
+
+}
+
+/* Table Styles */
+table{
+
+  width:100%;
+
+  border-collapse:collapse;
+
+  text-align:center;
+
+  background:white;
+
+}
+
+/* Table Heading */
+th{
+
+  background:#007bff;
+
+  color:white;
+
+}
+
+/* Table Cells */
+th,
+td{
+
+  border:1px solid #444;
+
+  padding:12px;
+
+}
+
+/* Zebra Striping */
+tr:nth-child(even){
+
+  background:#eef7ff;
+
+}
+
+/* News Article */
+.newsArticle{
+
+  column-count:2;
+
+  column-gap:30px;
+
+  column-rule:1px solid gray;
+
+  text-align:justify;
+
+  font-size:17px;
+
+}
+
+/* Form Styles */
+form{
+
+  display:flex;
+
+  flex-direction:column;
+
+  gap:12px;
+
+}
+
+/* Input Fields */
+input,
+select,
+textarea,
+button{
+
+  padding:12px;
+
+  border:1px solid #888;
+
+  border-radius:6px;
+
+  font-size:16px;
+
+}
+
+/* Focus Outline */
+input:focus,
+select:focus,
+textarea:focus{
+
+  outline:3px solid orange;
+
+  border-color:#007bff;
+
+}
+
+/* CTA Button */
+.cta-button{
+
+  background:#007bff;
+
+  color:white;
+
+  font-weight:700;
+
+  cursor:pointer;
+
+  transition:0.3s;
+
+}
+
+/* CTA Hover */
+.cta-button:hover{
+
+  background:#004da8;
+
+}
+
+/* General Button */
+button{
+
+  background:#222;
+
+  color:white;
+
+  cursor:pointer;
+
+}
+
+/* General Button Hover */
+button:hover{
+
+  background:#444;
+
+}
+
+/* Phone Error */
+#phoneError{
+
+  font-weight:bold;
+
+}
+
+/* Confirmation Output */
+#confirmation{
+
+  color:green;
+
+  font-weight:bold;
+
+}
+
+/* Video */
+video{
+
+  max-width:100%;
+
+  border:4px solid #007bff;
+
+  border-radius:10px;
+
+}
+
+/* Footer */
+footer{
+
+  background:rgba(0,0,0,0.9);
+
+  color:white;
+
+  text-align:center;
+
+  padding:18px;
+
+  margin-top:30px;
+
+}
+
+/* Responsive Design */
+@media screen and (max-width:768px){
+
+  #mainHeader h1{
+
+    font-size:24px;
+
+  }
+
+  nav ul li{
+
+    display:block;
+
+    margin:12px 0;
+
+  }
+
+  .eventContainer{
+
+    grid-template-columns:1fr;
+
+  }
+
+  .event-img{
+
+    height:220px;
+
+  }
+
+  section{
+
+    width:95%;
+
+    padding:18px;
+
+  }
+
+  h2{
+
+    font-size:22px;
+
+  }
+
+  .newsArticle{
+
+    column-count:1;
+
+  }
+
+}

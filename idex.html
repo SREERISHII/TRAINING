@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Community Connect Portal</title>
+
+  <!-- Internal CSS -->
+  <style>
+
+    body{
+      background-color:#f0f7ff;
+    }
+
+  </style>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body onbeforeunload="return warnUser()">
+
+  <!-- Header -->
+  <header id="mainHeader">
+
+    <!-- Inline CSS -->
+    <h1 style="color:darkred;">
+      Community Connect Portal
+    </h1>
+
+    <p class="tagline">
+      Bringing Residents Together Through Events
+    </p>
+
+    <!-- Navigation -->
+    <nav>
+
+      <ul>
+
+        <li>
+          <a href="#home">Home</a>
+        </li>
+
+        <li>
+          <a href="#events">Events</a>
+        </li>
+
+        <li>
+          <a href="#admin">Schedule</a>
+        </li>
+
+        <li>
+          <a href="#news">Bulletin</a>
+        </li>
+
+        <li>
+          <a href="#registration">Register</a>
+        </li>
+
+        <li>
+          <a href="#contact">Contact</a>
+        </li>
+
+      </ul>
+
+    </nav>
+
+  </header>
+
+  <!-- Main Content -->
+  <main>
+
+    <!-- Home Section -->
+    <section id="home">
+
+      <div id="welcomeBanner">
+
+        <h2>Welcome to the Community Portal</h2>
+
+        <p>
+
+          Discover local events, activities, and volunteer programs.
+
+          <span style="color:yellow;font-weight:bold;">
+            Register today and enjoy free benefits!
+          </span>
+
+        </p>
+
+      </div>
+
+      <p class="highlight">
+        New summer events are now open for registration.
+      </p>
+
+    </section>
+
+    <!-- Events Section -->
+    <section id="events">
+
+      <h2>Featured Events</h2>
+
+      <div class="eventContainer">
+
+        <!-- Card 1 -->
+        <div class="eventCard">
+
+          <img
+            src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?auto=format&fit=crop&w=600&q=80"
+            alt="Music Festival"
+            title="Music Festival"
+            class="event-img"
+            ondblclick="enlargeImage(this)">
+
+          <h3>Music Festival</h3>
+
+          <p>
+            Live music performances and cultural celebrations.
+          </p>
+
+        </div>
+
+        <!-- Card 2 -->
+        <div class="eventCard">
+
+          <img
+            src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=600&q=80"
+            alt="Food Carnival"
+            title="Food Carnival"
+            class="event-img"
+            ondblclick="enlargeImage(this)">
+
+          <h3>Food Carnival</h3>
+
+          <p>
+            Enjoy delicious dishes from local food vendors.
+          </p>
+
+        </div>
+
+        <!-- Card 3 -->
+        <div class="eventCard">
+
+          <img
+            src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=600&q=80"
+            alt="Sports Event"
+            title="Sports Event"
+            class="event-img"
+            ondblclick="enlargeImage(this)">
+
+          <h3>Sports Meet</h3>
+
+          <p>
+            Participate in exciting games and competitions.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- Table Section -->
+    <section id="admin">
+
+      <h2>Upcoming Event Schedule</h2>
+
+      <table>
+
+        <tr>
+
+          <th>Event</th>
+
+          <th>Date</th>
+
+          <th>Entry Fee</th>
+
+        </tr>
+
+        <tr>
+
+          <td>Music Festival</td>
+
+          <td>10 June 2026</td>
+
+          <td>₹100</td>
+
+        </tr>
+
+        <tr>
+
+          <td>Food Carnival</td>
+
+          <td>12 June 2026</td>
+
+          <td>₹50</td>
+
+        </tr>
+
+        <tr>
+
+          <td>Sports Meet</td>
+
+          <td>15 June 2026</td>
+
+          <td>₹80</td>
+
+        </tr>
+
+      </table>
+
+    </section>
+
+    <!-- News Section -->
+    <section id="news">
+
+      <h2>Community Bulletin</h2>
+
+      <article class="newsArticle">
+
+        The city council has introduced several new initiatives to encourage
+        public participation in community activities. Residents are invited
+        to attend music festivals, volunteer programs, health awareness camps,
+        and educational workshops throughout the month.
+
+        Citizens are encouraged to register early due to limited seating
+        for certain activities and workshops.
+
+      </article>
+
+    </section>
+
+    <!-- Registration -->
+    <section id="registration">
+
+      <h2>Event Registration Form</h2>
+
+      <form id="eventForm" onsubmit="registerEvent(event)">
+
+        <input
+          type="text"
+          id="name"
+          placeholder="Enter your name"
+          required
+          autofocus>
+
+        <input
+          type="email"
+          id="email"
+          placeholder="Enter your email"
+          required>
+
+        <input
+          type="text"
+          id="phone"
+          placeholder="Phone number"
+          onblur="validatePhone()">
+
+        <p id="phoneError"></p>
+
+        <input type="date" required>
+
+        <select
+          id="eventType"
+          onchange="showFee(); savePreference();"
+          required>
+
+          <option value="">
+            Select Event
+          </option>
+
+          <option value="Music Festival">
+            Music Festival
+          </option>
+
+          <option value="Food Carnival">
+            Food Carnival
+          </option>
+
+          <option value="Sports Meet">
+            Sports Meet
+          </option>
+
+        </select>
+
+        <p id="feeOutput"></p>
+
+        <textarea
+          id="message"
+          placeholder="Enter your feedback"
+          onkeyup="countCharacters()"></textarea>
+
+        <p>
+
+          Character Count:
+          <span id="charCount">0</span>
+
+        </p>
+
+        <button
+          type="submit"
+          class="cta-button"
+          onclick="buttonClickMessage()">
+
+          Submit Registration
+
+        </button>
+
+        <output id="confirmation"></output>
+
+      </form>
+
+      <button onclick="clearPreferences()">
+        Clear Saved Preferences
+      </button>
+
+    </section>
+
+    <!-- Video -->
+    <section id="video">
+
+      <h2>Community Promo Video</h2>
+
+      <video
+        width="500"
+        controls
+        oncanplay="videoReady()">
+
+        <source
+          src="https://www.w3schools.com/html/mov_bbb.mp4"
+          type="video/mp4">
+
+      </video>
+
+      <p id="videoMsg"></p>
+
+    </section>
+
+    <!-- Location -->
+    <section id="location">
+
+      <h2>Locate Nearby Events</h2>
+
+      <button onclick="findNearbyEvents()">
+
+        Find My Location
+
+      </button>
+
+      <p id="locationOutput"></p>
+
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+
+      <h2>Contact Information</h2>
+
+      <p>Email: support@communityportal.com</p>
+
+      <p>Phone: +91 9876543210</p>
+
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+
+    <p>
+      © 2026 Community Connect Portal
+    </p>
+
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
