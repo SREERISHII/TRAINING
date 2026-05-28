@@ -1,14 +1,11 @@
-/* Google Font Import */
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
 
-/* Universal Selector */
 *{
   margin:0;
   padding:0;
   box-sizing:border-box;
 }
 
-/* Body Styles */
 body{
 
   font-family:'Poppins',sans-serif;
@@ -25,7 +22,6 @@ body{
 
 }
 
-/* Header Styles */
 #mainHeader{
 
   background:rgba(0,0,0,0.82);
@@ -40,7 +36,6 @@ body{
 
 }
 
-/* Main Heading */
 #mainHeader h1{
 
   font-size:38px;
@@ -51,7 +46,6 @@ body{
 
 }
 
-/* Tagline */
 .tagline{
 
   margin-top:8px;
@@ -64,16 +58,14 @@ body{
 
 }
 
-/* Navigation Menu */
 nav ul{
 
-  list-style-type:none;
+  list-style:none;
 
   margin-top:18px;
 
 }
 
-/* Navigation List */
 nav ul li{
 
   display:inline-block;
@@ -82,8 +74,7 @@ nav ul li{
 
 }
 
-/* Navigation Links */
-nav a:link{
+nav a{
 
   color:white;
 
@@ -93,27 +84,12 @@ nav a:link{
 
 }
 
-nav a:visited{
-
-  color:#d3d3d3;
-
-}
-
 nav a:hover{
 
   color:#00c3ff;
 
-  text-decoration:underline;
-
 }
 
-nav a:active{
-
-  color:yellow;
-
-}
-
-/* Section Styles */
 section{
 
   width:90%;
@@ -130,7 +106,6 @@ section{
 
 }
 
-/* Section Headings */
 h2{
 
   background:linear-gradient(to right,#007bff,#00d4ff);
@@ -145,19 +120,8 @@ h2{
 
   margin-bottom:20px;
 
-  letter-spacing:1px;
-
 }
 
-/* Group Selector */
-h3,
-p{
-
-  letter-spacing:0.4px;
-
-}
-
-/* Welcome Banner */
 #welcomeBanner{
 
   background:#0057b8;
@@ -172,7 +136,6 @@ p{
 
 }
 
-/* Highlight Box */
 .highlight{
 
   background:rgba(255,255,0,0.75);
@@ -185,12 +148,9 @@ p{
 
   font-weight:600;
 
-  text-align:center;
-
 }
 
-/* Event Container */
-.eventContainer{
+#eventContainer{
 
   display:grid;
 
@@ -200,7 +160,6 @@ p{
 
 }
 
-/* Event Cards */
 .eventCard{
 
   background:#ffffff;
@@ -217,16 +176,12 @@ p{
 
 }
 
-/* Hover Effect */
 .eventCard:hover{
 
   transform:translateY(-5px);
 
-  box-shadow:0 5px 12px rgba(0,0,0,0.2);
-
 }
 
-/* Event Images */
 .event-img{
 
   width:100%;
@@ -239,11 +194,8 @@ p{
 
   border:4px solid #00bfff;
 
-  cursor:pointer;
-
 }
 
-/* Table Styles */
 table{
 
   width:100%;
@@ -252,11 +204,8 @@ table{
 
   text-align:center;
 
-  background:white;
-
 }
 
-/* Table Heading */
 th{
 
   background:#007bff;
@@ -265,7 +214,6 @@ th{
 
 }
 
-/* Table Cells */
 th,
 td{
 
@@ -275,14 +223,12 @@ td{
 
 }
 
-/* Zebra Striping */
 tr:nth-child(even){
 
   background:#eef7ff;
 
 }
 
-/* News Article */
 .newsArticle{
 
   column-count:2;
@@ -293,11 +239,8 @@ tr:nth-child(even){
 
   text-align:justify;
 
-  font-size:17px;
-
 }
 
-/* Form Styles */
 form{
 
   display:flex;
@@ -308,7 +251,6 @@ form{
 
 }
 
-/* Input Fields */
 input,
 select,
 textarea,
@@ -324,18 +266,14 @@ button{
 
 }
 
-/* Focus Outline */
 input:focus,
 select:focus,
 textarea:focus{
 
   outline:3px solid orange;
 
-  border-color:#007bff;
-
 }
 
-/* CTA Button */
 .cta-button{
 
   background:#007bff;
@@ -346,18 +284,14 @@ textarea:focus{
 
   cursor:pointer;
 
-  transition:0.3s;
-
 }
 
-/* CTA Hover */
 .cta-button:hover{
 
   background:#004da8;
 
 }
 
-/* General Button */
 button{
 
   background:#222;
@@ -368,30 +302,12 @@ button{
 
 }
 
-/* General Button Hover */
 button:hover{
 
   background:#444;
 
 }
 
-/* Phone Error */
-#phoneError{
-
-  font-weight:bold;
-
-}
-
-/* Confirmation Output */
-#confirmation{
-
-  color:green;
-
-  font-weight:bold;
-
-}
-
-/* Video */
 video{
 
   max-width:100%;
@@ -402,7 +318,6 @@ video{
 
 }
 
-/* Footer */
 footer{
 
   background:rgba(0,0,0,0.9);
@@ -417,14 +332,7 @@ footer{
 
 }
 
-/* Responsive Design */
 @media screen and (max-width:768px){
-
-  #mainHeader h1{
-
-    font-size:24px;
-
-  }
 
   nav ul li{
 
@@ -434,29 +342,9 @@ footer{
 
   }
 
-  .eventContainer{
+  #eventContainer{
 
     grid-template-columns:1fr;
-
-  }
-
-  .event-img{
-
-    height:220px;
-
-  }
-
-  section{
-
-    width:95%;
-
-    padding:18px;
-
-  }
-
-  h2{
-
-    font-size:22px;
 
   }
 
